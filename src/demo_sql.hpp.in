@@ -1,0 +1,6 @@
+#pragma once
+
+namespace headroom {
+inline constexpr char seed_sql[] = R"sql(@SEED_SQL@)sql";
+inline constexpr char upgrade_sql[] = R"sql(@UPGRADE_SQL@)sql";
+}
