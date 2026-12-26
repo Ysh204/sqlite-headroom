@@ -101,3 +101,7 @@ Use the exit code to gate a release. With `--json`, standard output holds one re
 | [Integration tests](tests/integration.cpp) and [CLI tests](tests/cli.cmake) | Exercise transient journals and sorts, a live WAL snapshot, input preservation, transaction errors, line attribution, exact budget boundaries, and normal CLI file inputs. |
 
 To follow one migration through the code, start with `profile()`, follow `run_statements()` into the VFS write callback, then look at `Report::peak_interval()` and the CLI's budget comparison.
+
+## License
+
+MIT. See [LICENSE](LICENSE). SQLite itself is in the public domain.
